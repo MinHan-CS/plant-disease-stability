@@ -1,0 +1,7 @@
+-r requirements.txt
+torch==2.14.1
+scikit-learn==1.7.1
+scipy==1.16.0
+threadpoolctl>=3.1
+
+Pillow==11.0.0

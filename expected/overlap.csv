@@ -1,0 +1,7 @@
+﻿dataset,selection,overlap
+wild,random,36.22197564584045
+wild,centroid,64.00691362239671
+wild,kcenter,54.84522590190053
+wild,kmeans,47.43655400022761
+doc,random,20.919540229885058
+doc,kmeans,32.356853980417206

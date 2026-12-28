@@ -1,0 +1,129 @@
+﻿dataset,class_id,class_name,crop_id,crop,train,val,test,total
+wild,0,apple black rot,0,apple,49,17,16,82
+wild,1,apple mosaic virus,0,apple,53,18,18,89
+wild,2,apple rust,0,apple,82,27,27,136
+wild,3,apple scab,0,apple,153,51,51,255
+wild,4,banana anthracnose,1,banana,41,14,14,69
+wild,5,banana black leaf streak,1,banana,94,31,31,156
+wild,6,banana bunchy top,1,banana,85,29,28,142
+wild,7,banana cigar end rot,1,banana,34,12,11,57
+wild,8,banana cordana leaf spot,1,banana,31,10,10,51
+wild,9,banana panama disease,1,banana,38,13,12,63
+wild,10,basil downy mildew,2,basil,38,13,12,63
+wild,11,bean halo blight,3,bean,33,11,11,55
+wild,12,bean mosaic virus,3,bean,34,12,11,57
+wild,13,bean rust,3,bean,68,23,23,114
+wild,14,bell pepper bacterial spot,4,bell pepper,41,14,14,69
+wild,15,bell pepper blossom end rot,4,bell pepper,65,22,22,109
+wild,16,blueberry anthracnose,5,blueberry,24,8,8,40
+wild,17,blueberry botrytis blight,5,blueberry,22,7,7,36
+wild,18,blueberry mummy berry,5,blueberry,28,9,9,46
+wild,19,blueberry rust,5,blueberry,26,9,9,44
+wild,20,blueberry scorch,5,blueberry,25,9,8,42
+wild,21,broccoli alternaria leaf spot,6,broccoli,32,11,10,53
+wild,22,cabbage alternaria leaf spot,7,cabbage,30,10,10,50
+wild,23,cabbage black rot,7,cabbage,74,25,24,123
+wild,24,cabbage downy mildew,7,cabbage,50,17,16,83
+wild,25,carrot alternaria leaf blight,8,carrot,35,12,11,58
+wild,26,carrot cavity spot,8,carrot,43,15,14,72
+wild,27,cauliflower alternaria leaf spot,9,cauliflower,23,8,8,39
+wild,28,cauliflower bacterial soft rot,9,cauliflower,20,7,6,33
+wild,29,celery early blight,10,celery,21,7,7,35
+wild,30,cherry leaf spot,11,cherry,64,22,21,107
+wild,31,cherry powdery mildew,11,cherry,19,7,6,32
+wild,32,citrus canker,12,citrus,233,78,77,388
+wild,33,citrus greening disease,12,citrus,80,27,26,133
+wild,34,coffee berry blotch,13,coffee,64,21,21,106
+wild,35,coffee leaf rust,13,coffee,95,32,32,159
+wild,36,corn gray leaf spot,14,corn,64,22,21,107
+wild,37,corn northern leaf blight,14,corn,78,26,26,130
+wild,38,corn rust,14,corn,106,36,35,177
+wild,39,corn smut,14,corn,121,41,40,202
+wild,40,cucumber angular leaf spot,15,cucumber,109,37,36,182
+wild,41,cucumber bacterial wilt,15,cucumber,65,22,21,108
+wild,42,cucumber powdery mildew,15,cucumber,108,36,36,180
+wild,43,eggplant cercospora leaf spot,16,eggplant,34,12,11,57
+wild,44,eggplant phomopsis fruit rot,16,eggplant,28,9,9,46
+wild,45,eggplant phytophthora blight,16,eggplant,20,7,6,33
+wild,46,garlic leaf blight,17,garlic,55,18,18,91
+wild,47,garlic rust,17,garlic,64,21,21,106
+wild,48,ginger sheath blight,18,ginger,37,13,12,62
+wild,49,grape black rot,19,grape,73,24,24,121
+wild,50,grape downy mildew,19,grape,167,56,55,278
+wild,51,grape leaf spot,19,grape,51,17,17,85
+wild,52,grapevine leafroll disease,19,grape,43,14,14,71
+wild,53,lettuce downy mildew,20,lettuce,49,17,16,82
+wild,54,lettuce mosaic virus,20,lettuce,23,8,8,39
+wild,55,maple tar spot,21,maple,68,23,22,113
+wild,56,peach brown rot,22,peach,100,33,33,166
+wild,57,peach leaf curl,22,peach,109,37,36,182
+wild,58,peach scab,22,peach,45,15,15,75
+wild,59,plum brown rot,23,plum,46,15,15,76
+wild,60,plum pocket disease,23,plum,34,12,11,57
+wild,61,plum pox virus,23,plum,19,7,6,32
+wild,62,plum rust,23,plum,20,7,7,34
+wild,63,potato early blight,24,potato,68,23,23,114
+wild,64,potato late blight,24,potato,69,23,23,115
+wild,65,raspberry fire blight,25,raspberry,19,6,6,31
+wild,66,raspberry gray mold,25,raspberry,23,8,7,38
+wild,67,raspberry yellow rust,25,raspberry,22,7,7,36
+wild,68,rice blast,26,rice,50,17,16,83
+wild,69,rice sheath blight,26,rice,42,14,14,70
+wild,70,soybean bacterial blight,27,soybean,51,17,17,85
+wild,71,soybean brown spot,27,soybean,35,12,12,59
+wild,72,soybean downy mildew,27,soybean,85,28,28,141
+wild,73,soybean frog eye leaf spot,27,soybean,126,42,42,210
+wild,74,soybean mosaic,27,soybean,69,23,23,115
+wild,75,soybean rust,27,soybean,70,24,23,117
+wild,76,squash powdery mildew,28,squash,103,35,34,172
+wild,77,strawberry anthracnose,29,strawberry,35,12,11,58
+wild,78,strawberry leaf scorch,29,strawberry,23,8,8,39
+wild,79,tobacco blue mold,30,tobacco,34,12,11,57
+wild,80,tobacco brown spot,30,tobacco,35,12,12,59
+wild,81,tobacco mosaic virus,30,tobacco,25,8,8,41
+wild,82,tomato bacterial leaf spot,31,tomato,63,21,21,105
+wild,83,tomato early blight,31,tomato,105,35,35,175
+wild,84,tomato late blight,31,tomato,98,33,32,163
+wild,85,tomato leaf mold,31,tomato,94,31,31,156
+wild,86,tomato mosaic virus,31,tomato,35,12,11,58
+wild,87,tomato septoria leaf spot,31,tomato,73,24,24,121
+wild,88,tomato yellow leaf curl virus,31,tomato,53,18,18,89
+wild,89,wheat bacterial leaf streak (black chaff),32,wheat,66,22,22,110
+wild,90,wheat head scab,32,wheat,167,56,56,279
+wild,91,wheat leaf rust,32,wheat,74,25,25,124
+wild,92,wheat loose smut,32,wheat,115,38,38,191
+wild,93,wheat powdery mildew,32,wheat,157,53,52,262
+wild,94,wheat septoria blotch,32,wheat,120,40,40,200
+wild,95,wheat stem rust,32,wheat,84,28,28,140
+wild,96,wheat stripe rust,32,wheat,196,66,65,327
+wild,97,zucchini bacterial wilt,33,zucchini,48,16,16,80
+wild,98,zucchini downy mildew,33,zucchini,26,9,9,44
+wild,99,zucchini powdery mildew,33,zucchini,128,43,42,213
+wild,100,zucchini yellow mosaic virus,33,zucchini,57,19,19,95
+doc,0,Apple Scab Leaf,0,apple,83,,10,93
+doc,1,Apple leaf,0,apple,82,,9,91
+doc,2,Apple rust leaf,0,apple,78,,10,88
+doc,3,Bell_pepper leaf,1,bell pepper,53,,8,61
+doc,4,Bell_pepper leaf spot,1,bell pepper,62,,9,71
+doc,5,Blueberry leaf,2,blueberry,103,,11,114
+doc,6,Cherry leaf,3,cherry,47,,10,57
+doc,7,Corn Gray leaf spot,4,corn,61,,3,64
+doc,8,Corn leaf blight,4,corn,178,,9,187
+doc,9,Corn rust leaf,4,corn,106,,10,116
+doc,10,Peach leaf,6,peach,102,,9,111
+doc,11,Potato leaf early blight,7,potato,103,,6,109
+doc,12,Potato leaf late blight,7,potato,95,,5,100
+doc,13,Raspberry leaf,8,raspberry,112,,7,119
+doc,14,Soyabean leaf,9,soybean,57,,8,65
+doc,15,Squash Powdery mildew leaf,10,squash,124,,6,130
+doc,16,Strawberry leaf,11,strawberry,88,,8,96
+doc,17,Tomato Early blight leaf,12,tomato,77,,9,86
+doc,18,Tomato Septoria leaf spot,12,tomato,137,,11,148
+doc,19,Tomato leaf,12,tomato,55,,8,63
+doc,20,Tomato leaf bacterial spot,12,tomato,101,,8,109
+doc,21,Tomato leaf late blight,12,tomato,100,,10,110
+doc,22,Tomato leaf mosaic virus,12,tomato,44,,10,54
+doc,23,Tomato leaf yellow virus,12,tomato,68,,6,74
+doc,24,Tomato mold leaf,12,tomato,84,,6,90
+doc,25,grape leaf,5,grape,57,,12,69
+doc,26,grape leaf black rot,5,grape,56,,8,64
