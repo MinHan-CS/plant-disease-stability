@@ -1,6 +1,6 @@
 # Do More Stable Predictions Mean Better Recognition?
 
-**Support Set Selection and Error Transitions in Few-Shot Plant Disease Recognition** · R5 课程论文复核包
+**Support Set Selection and Error Transitions in Few-Shot Plant Disease Recognition** 
 
 同一张病叶在 30 轮中始终判错和始终判对，对错翻转率都为零。这里用逐图预测复核平均准确率、对错翻转、错误一致性和持续错误，追踪作物校正前后哪些图被纠正、哪些图仍然判错。
 
